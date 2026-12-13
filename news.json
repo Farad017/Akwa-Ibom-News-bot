@@ -1,7 +1,11 @@
 {
-  "updated": "2026-12-12T21:45:21.037472+00:00",
+  "updated": "2026-12-13T07:23:00.250500+00:00",
   "query": "akwa ibom",
   "stories": [
+    {
+      "title": "Why Umo Eno deserves second term as Akwa Ibom governor, by Umana",
+      "url": "https://businessday.ng/life/article/why-umo-eno-deserves-second-term-as-akwa-ibom-governor-by-umana"
+    },
     {
       "title": "Police Arrest Two Over Illegal Arms in Akwa Ibom",
       "url": "https://newscentraltv.com/police-arrest-two-over-illegal-arms-in-akwa-ibom"
@@ -9,14 +13,6 @@
     {
       "title": "Akwa Ibom Police Arrest Two Suspected Illegal Arms Servicing And Ammunition Suppliers",
       "url": "https://ng.headtopics.com/news/akwa-ibom-police-arrest-two-suspected-illegal-arms-90689550"
-    },
-    {
-      "title": "Akwa Ibom Police Dismantle Illegal Roadblocks, Arrest Suspects During Enforcement Exercise",
-      "url": "https://ait.live/akwa-ibom-police-dismantle-illegal-roadblocks-arrest-suspects-during-enforcement-exercise"
-    },
-    {
-      "title": "Police arrest two, recover 21 live cartridges, 25kg gunpowder in Akwa Ibom",
-      "url": "https://www.msn.com/en-xl/news/other/police-arrest-two-recover-21-live-cartridges-25kg-gunpowder-in-akwa-ibom/ar-AA2jqsXb"
     },
     {
       "title": "Akwa Ibom 2027: APC targets 75,000 votes from Itu council area",
@@ -27,12 +23,20 @@
       "url": "https://thesun.ng/akwa-ibom-nuc-approves-24-academic-programmes-for-fuatec"
     },
     {
+      "title": "Akwa Ibom Police Dismantle Illegal Roadblocks, Arrest Suspects During Enforcement Exercise",
+      "url": "https://ait.live/akwa-ibom-police-dismantle-illegal-roadblocks-arrest-suspects-during-enforcement-exercise"
+    },
+    {
       "title": "Dakkada Tower: Akwa Ibom's 21-Storey smart commercial building reshaping Uyo's skyline",
       "url": "https://mjengohub.co.ke/articles/architecture/dakkada-tower-akwa-iboms-21-storey-smart-commercial-building-reshaping-uyos-skyline"
     },
     {
-      "title": "Akpabio declares opposition dead in Akwa Ibom",
-      "url": "https://thenationonlineng.net/akpabio-declares-opposition-dead-in-akwa-ibom"
+      "title": "A'Ibom: Police Arrest Two Suspects With 21 Live Cartridges, 25kg Of Gunpower",
+      "url": "https://newtelegraphng.com/aibom-police-arrest-two-suspects-with-21-live-cartridges-25kg-of-gunpower"
+    },
+    {
+      "title": "APC media group asks Atiku to apologise to Akwa Ibom over ALSCON's alleged collapse",
+      "url": "https://thenationonlineng.net/apc-media-group-asks-atiku-to-apologise-to-akwa-ibom-over-alscons-alleged-collapse"
     }
   ]
 }
